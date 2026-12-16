@@ -1,0 +1,38 @@
+/* Samsa Games: ajustes sobre la vitrina */
+.hero.full .vid-bg{opacity:.7}
+.hero.full::after{background:linear-gradient(90deg,rgba(7,13,26,.88) 0%,rgba(7,13,26,.55) 45%,rgba(7,13,26,0) 80%),linear-gradient(180deg,rgba(7,13,26,.55) 0%,rgba(7,13,26,0) 30%,rgba(7,13,26,.2) 60%,rgba(7,13,26,.95) 100%)}
+.g2 .tile.tall{aspect-ratio:4/3}
+.hero__logo.games{height:clamp(84px,9vw,124px)}
+.hero__title.ia{font-size:clamp(44px,7.6vw,120px)}
+.hero__lead{max-width:44ch;margin-top:26px;font-size:clamp(17px,1.7vw,22px);line-height:1.45;color:#E4ECF7;font-weight:500}
+.svcs.four{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none}
+.svcs a{color:inherit;text-decoration:none;display:grid;gap:4px}
+.svcs a:hover b{color:var(--green-br)}
+.split{display:grid;grid-template-columns:minmax(0,2.7fr) minmax(0,1fr);gap:clamp(6px,.8vw,12px)}
+.split .tile.wv{aspect-ratio:16/9}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(6px,.8vw,12px)}
+.g2 .tile{aspect-ratio:16/9}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,.8vw,12px)}
+.g3 .tile{aspect-ratio:1/1}
+.tags{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{font-size:13px;font-weight:600;color:#DCE6F4;border:1px solid rgba(255,255,255,.22);border-radius:30px;padding:6px 12px}
+.tile.note{justify-content:flex-end}
+.mini.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mini.four div{min-height:clamp(150px,17vw,260px);align-content:end;background:linear-gradient(140deg,#13254A,#0E1B34)}
+.mini.four b{font-size:clamp(20px,2.2vw,30px);line-height:1.12;font-weight:800}
+.steps.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps.four b{font-size:18px}
+.steps.four span{font-size:14.5px}
+.faq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:40px}
+.faq h3{font-size:18px;font-weight:700;line-height:1.3;color:var(--ink)}
+.faq p{font-size:15px;line-height:1.6;color:var(--muted);margin-top:10px}
+.foot .logo-f{height:64px}
+@media (max-width:980px){
+  .svcs.four,.mini.four,.steps.four{grid-template-columns:1fr 1fr}
+  .split,.faq{grid-template-columns:1fr}
+  .g3{grid-template-columns:1fr 1fr}.g3 .note{grid-column:span 2;aspect-ratio:auto}
+}
+@media (max-width:520px){
+  .svcs.four,.g2,.g3,.steps.four{grid-template-columns:1fr}
+  .g3 .note{grid-column:auto}
+}
